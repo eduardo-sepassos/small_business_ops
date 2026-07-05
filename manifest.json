@@ -1,0 +1,24 @@
+{
+  "manifest_version": "0.2",
+  "name": "small_business_ops",
+  "version": "1.0.0",
+  "description": "MCP server exposing catalog, orders, availability, and payment-link tools for small business operations.",
+  "author": {
+    "name": "Eduardo Sepassos"
+  },
+  "server": {
+    "type": "python",
+    "entry_point": "app/server.py",
+    "mcp_config": {
+      "command": "C:\\Users\\dudus\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "args": [
+        "${__dirname}/app/server.py"
+      ],
+      "env": {
+        "PIX_KEY": "+5527999996122",
+        "PIX_MERCHANT_CITY": "VITORIA"
+      }
+    }
+  },
+  "license": "MIT"
+}
