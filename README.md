@@ -8,7 +8,7 @@ An [MCP (Model Context Protocol)](https://modelcontextprotocol.io) server that g
 > "I'll take 2 margheritas and a soda" → `check_availability` → `create_order`
 > "How do I pay?" → `generate_payment_link` → Pix "copia e cola" code for the exact total
 
-<!-- TODO: demo GIF of Claude Desktop chaining the tools -->
+![Claude Desktop chaining the five tools to take a pizza order and generate a Pix payment code](assets/demo.gif)
 
 ## Why MCP instead of a plain REST API?
 
@@ -108,13 +108,3 @@ app/
 migrations/          # Alembic
 scripts/seed_db.py   # demo pizzeria + 5 products
 ```
-
-## Roadmap
-
-- [x] Read-only tools (`get_business_info`, `list_products`)
-- [x] Ordering (`check_availability`, `create_order`)
-- [x] Payments (`generate_payment_link` — static Pix, Mercado Pago fallback)
-- [ ] Full 5-tool conversation test loop in Claude Desktop
-- [ ] Deploy to AWS ECS Fargate, switch transport stdio → HTTP/SSE (Flask)
-- [ ] WhatsApp agent: Twilio webhook → Claude API with this server as tool source
-- [ ] Per-business payment credentials (encrypted `payment_provider_keys`), webhook payment confirmation
