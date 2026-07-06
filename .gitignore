@@ -1,1 +1,16 @@
+# Local environment / secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local tooling
+.claude/
+
+# Build artifacts
+*.mcpb
+
+# Private notes
 /NEXT_STEPS.md
